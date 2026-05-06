@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ej9- formulario</title>
+</head>
+<body>
+    <h1>Encuesta sobre productos deportivos</h1>
+    <form action="/tratar_form.php" method="get" enctype="multipart/form-data">
+        <p>
+            <label for="nombre">Apellido y Nombre:</label><br>
+            <input placeholder="Juan Perez" type="text" id="nombre" name="nombre" required>
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input placeholder="ejemplo@dominio.com" type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            ¿Desea recibir información por email?<br>
+            <input type="radio" id="si" name="suscripcion" value="si">
+            <label for="si">Si</label>
+            <input type="radio" id="no" name="suscripcion" value="no">
+            <label for="no">No</label>
+        </p>
+
+         <p>
+            Deportes de interés (puede marcar varios):<br>
+            <input type="checkbox" id="futbol" name="deportes[]" value="futbol">
+            <label for="futbol">Fútbol</label><br>
+            <input type="checkbox" id="basquet" name="deportes[]" value="basquet">
+            <label for="basquet">Básquet</label><br>
+            <input type="checkbox" id="tenis" name="deportes[]" value="tenis">
+            <label for="tenis">Tenis</label><br>
+            <input type="checkbox" id="running" name="deportes[]" value="running">
+            <label for="running">Running</label><br>
+            <input type="checkbox" id="natacion" name="deportes[]" value="natacion">
+            <label for="natacion">Natación</label>
+        </p>
+        <p>
+        Indique del 0 al 10 cuanto le gusta esta web
+        <br>
+        <span>0 (Nada)</span>
+        <input type="range" value="5" min="0" max="10"name="rangogusto" id="rangogusto">
+        <span>10 (Mucho)</span>
+        </p>
+
+        <p>
+        <label for="colorprenda">Indique un color que desearía que se utilice en las prendas deportivas en la próxima temporada
+            </label>
+        <input type="color" value="#rrggbb" name="colorprenda" id="colorprenda">
+        </p>
+
+        <p>
+        <label for="fechadia">Indique la fecha del día</label>
+        <input type="date" name="fechadia" id="fechadia">
+        </p>
+
+        <p>
+        <label for="contacto">Ingrese su número de contacto</label>
+        <input type="tel" name="contacto" id="contacto">
+        </p>
+
+        <p>
+            Horario en el que se lo puede contactar<br>
+        Desde: <input type="time" name="desde_hora" id="desde_hora">
+        Hasta: <input type="time" name="hasta_hora" id="hasta_hora">
+        </p>
+
+        <p>
+        <label for="modelo_archivo">Adjunte alguna prenda que le guste de internet</label>
+        <input type="file" id="modelo_archivo" name="modelo_archivo">
+        </p>
+
+        <p>
+            <input type="submit" value="Enviar Encuesta">
+            <input type="reset" value="Limpiar Formulario">
+        </p>
+    </form>
+</body>
+</html>

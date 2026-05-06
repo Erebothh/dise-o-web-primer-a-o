@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ej10 Formulario SELECT</title>
+</head>
+<body>
+    <h1>FACELOOK</h1>
+    <form action="registro.php" method="post">
+        <p>
+            <label for="nombre_apellido">Ingrese Apellido y Nombre:</label><br>
+            <input placeholder="Juan Perez" type="text" id="nombre_apellido" name="nombre_apellido" required>
+        </p>
+
+        <p>
+            <label for="documento">Ingrese su DNI:</label><br>
+            <input type="number" name="documento" id="documento" required>
+        </p>
+
+        <div>
+            <label for="pais">Cual es su País de Origen</label>
+            <select name="pais" id="pais">
+                <option value="albania">Albania</option>
+                <option value="alemania">Alemania</option>
+                <option value="afganistan">Afganistan</option>
+                <option value="argentina" selected>Argentina</option>
+                <option value="brasil">Brasil</option>
+                <option value="bolivia">Bolivia</option>
+                <option value="chile">Chile</option>
+                <option value="paraguay">Paraguay</option>
+                <option value="uruguay">Uruguay</option>
+            </select>
+        </div>
+        <button type="submit">REGISTRARME</button>
+    </form>
+</body>
+</html>
